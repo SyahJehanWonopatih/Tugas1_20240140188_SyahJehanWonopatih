@@ -17,27 +17,23 @@ h2{
     color: white;
 }
 
-/* Heading ketiga */
 h3{
     color: white;
     margin-bottom: 20px;
 }
 
-/* Styling gambar */
 img{
-    border-radius: 15px; /* bikin sudut gambar melengkung */
+    border-radius: 15px; 
     margin: 20px;
     box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
 }
 
-/* Styling paragraf */
 p{
     color: white;
     font-size: 16px;
     font-weight: bold;
 }
 
-/* Styling list */
 ul, ol{
     background: rgba(255,255,255,0.2);
     display: inline-block;
@@ -47,13 +43,11 @@ ul, ol{
     margin-top: 15px;
 }
 
-/* Judul list */
 b{
     color: white;
     font-size: 18px;
 }
 
-/* Container untuk daftar game dan jenis manusia */
 .container-lists{
     display: flex;
     justify-content: center;
@@ -62,7 +56,6 @@ b{
     margin-top: 20px;
 }
 
-/* Section untuk masing-masing list */
 .list-section{
     flex: 1;
     min-width: 280px;
@@ -85,7 +78,6 @@ b{
     color: white;
 }
 
-/* Styling untuk hasil tanggal */
 .date-display{
     background: rgba(255,255,255,0.1);
     border: 2px solid rgba(255,255,255,0.3);
@@ -103,7 +95,6 @@ b{
     font-size: 16px;
 }
 
-/* Styling Button biar lebih modern */
 input[type="button"] {
     padding: 10px 20px;
     font-size: 16px;
